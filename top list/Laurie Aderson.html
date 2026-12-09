@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+		<style>
+			* {
+				margin:0;
+				box-sizing:border-box;
+			}
+
+			/* div & section…*/
+
+			body > * {
+
+				/* outline: 1px solid fuchsia;*/
+				min-height: 100vh;
+
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				align-items: center;
+			}
+
+			#fixed{
+				position: fixed;
+				top:0;left:0;
+				width: 100%;
+				justify-content: space-between;
+				padding: 10vh;
+			}
+
+			html { scroll-snap-type: y mandatory;}
+			body > * { scroll-snap-align: center; }
+
+			/* style graphique */
+
+			body > * {font font-size:  8vw;}
+
+			body > * { font-style: italic;}
+			section:nth-of-type(1){background: pink; color: darkmagenta;}
+			section:nth-of-type(2){background: blue; color: blueviolet;}
+			section:nth-of-type(3){background: red; color: orangered;}
+			section:nth-of-type(4){background: yellow; color: yellowgreen;}
+			section:nth-of-type(5){background: green; color: greenyellow;}
+
+			section:nth-of-type(1){
+				background: url(mqdefault.jpg);
+				background-size: cover;
+				background-position: center;
+			}
+
+			section:nth-of-type(2){
+				background: url(712tQUrusKL._AC_UF894,1000_QL80_.jpg);
+				background-size: cover;
+				background-position: center;
+			}
+
+			section:nth-of-type(3){
+				background: url(images.jpg);
+				background-size: cover;
+				background-position: center;
+			}
+
+			section:nth-of-type(4){
+				background: url(images-1.jpg);
+				background-size: cover;
+				background-position: center;
+			}
+
+			section:nth-of-type(5){
+				background: url(k1rk1dkjw3v91.jpg);
+				background-size: cover;
+				background-position: center;
+			}
+
+
+
+
+
+		</style>
+
+<head>
+	<div id="fixed">
+		<h1>Is it</h1>
+		<h1>enough?</h1>
+	</div>
+	<section> <h1>complicated</h1></section>
+	<section> <h1>simple</h1></section>
+	<section> <h1>crazy</h1></section>
+	<section> <h1>beautiful</h1></section>
+	<section> <h1>stupid</h1></section>
+</head>
+<body>
+	
+</body>
+</html>
